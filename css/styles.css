@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+header {
+  background-color: #1b1f3b;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #8fb3ff;
+}
+
+section {
+  padding: 20px;
+  text-align: center;
+}
+
+h2 {
+  color: #1e5bd6;
+}
+
+/* Productos uno al lado del otro */
+#productos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+#productos h2,
+#aviso {
+  width: 100%;
+}
+
+article {
+  background-color: white;
+  width: 220px;
+  padding: 15px;
+  border: 1px solid #cccccc;
+  border-radius: 10px;
+}
+
+button {
+  background-color: #1e5bd6;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1b1f3b;
+}
+
+table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th,
+td {
+  border: 1px solid #cccccc;
+  padding: 10px;
+}
+
+th {
+  background-color: #1b1f3b;
+  color: white;
+}
+
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+
+form button {
+  margin-top: 15px;
+}
+
+footer {
+  background-color: #1b1f3b;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Para celulares */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  article {
+    width: 100%;
+  }
+}

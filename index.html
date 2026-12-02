@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CeluMundo</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>CeluMundo</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#precios">Precios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <p>Carrito: <span id="carrito">0</span></p>
+  </header>
+
+  <main>
+
+    <section id="inicio">
+      <h2>Bienvenidos a CeluMundo</h2>
+      <p>Somos una tienda de celulares en Ocaña. Tenemos celulares nuevos con garantía de 1 año.</p>
+      <img src="assets/img/celular-azul.svg" alt="Celular azul" width="150">
+    </section>
+
+    <section id="productos">
+      <h2>Productos</h2>
+
+      <article>
+        <img src="assets/img/celular-negro.svg" alt="Samsung Galaxy A15" width="100">
+        <h3>Samsung Galaxy A15</h3>
+        <p>$649.900</p>
+        <button onclick="comprar('Samsung Galaxy A15')">Comprar</button>
+      </article>
+
+      <article>
+        <img src="assets/img/celular-azul.svg" alt="Xiaomi Redmi Note 13" width="100">
+        <h3>Xiaomi Redmi Note 13</h3>
+        <p>$899.900</p>
+        <button onclick="comprar('Xiaomi Redmi Note 13')">Comprar</button>
+      </article>
+
+      <article>
+        <img src="assets/img/celular-verde.svg" alt="Motorola Moto G54" width="100">
+        <h3>Motorola Moto G54</h3>
+        <p>$749.900</p>
+        <button onclick="comprar('Motorola Moto G54')">Comprar</button>
+      </article>
+
+      <article>
+        <img src="assets/img/celular-morado.svg" alt="iPhone 13" width="100">
+        <h3>iPhone 13</h3>
+        <p>$2.799.900</p>
+        <button onclick="comprar('iPhone 13')">Comprar</button>
+      </article>
+
+      <p id="aviso"></p>
+    </section>
+
+    <section id="precios">
+      <h2>Tabla de precios</h2>
+      <table>
+        <tr>
+          <th>Celular</th>
+          <th>Memoria</th>
+          <th>Precio</th>
+        </tr>
+        <tr>
+          <td>Samsung Galaxy A15</td>
+          <td>128 GB</td>
+          <td>$649.900</td>
+        </tr>
+        <tr>
+          <td>Motorola Moto G54</td>
+          <td>256 GB</td>
+          <td>$749.900</td>
+        </tr>
+        <tr>
+          <td>Xiaomi Redmi Note 13</td>
+          <td>256 GB</td>
+          <td>$899.900</td>
+        </tr>
+        <tr>
+          <td>iPhone 13</td>
+          <td>128 GB</td>
+          <td>$2.799.900</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form id="formulario" novalidate>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" placeholder="Tu nombre">
+
+        <label for="correo">Correo:</label>
+        <input type="email" id="correo" placeholder="correo@ejemplo.com">
+
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" placeholder="3001234567">
+
+        <label for="comentario">Mensaje:</label>
+        <textarea id="comentario" rows="4"></textarea>
+
+        <button type="submit">Enviar</button>
+        <p id="mensaje"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>CeluMundo - Ocaña, Norte de Santander</p>
+    <p>Hecho por: Integrante 1 e Integrante 2</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
